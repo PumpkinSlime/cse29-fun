@@ -16,8 +16,10 @@
   <summary><b>👉 Click here to reveal the surprise! 👈</b></summary>
   <br>
   
-  *You got Rickrolled! 🕺*
-  
-  [![🎁🎁surprise🎁🎁](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+<em>You got Rickrolled! 🕺</em>
+<br><br>
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+  <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg" alt="surprise" width="400">
+</a>
 
 </details>
