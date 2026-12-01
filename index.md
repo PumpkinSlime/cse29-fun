@@ -5,3 +5,19 @@
 ## I Love Pokemon!
 
 ![Image](https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/006.png)
+
+
+<u>Play the classic</u> 
+[Chrome Dino Game](https://wayou.github.io/t-rex-runner/) here! (This is the cool feature!)
+
+### 🎁 A Special Surprise (Something fun or cool)
+
+<details>
+  <summary><b>👉 Click here to reveal the surprise! 👈</b></summary>
+  <br>
+  
+  *You got Rickrolled! 🕺*
+  
+  [![🎁🎁surprise🎁🎁](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+</details>
